@@ -1,0 +1,29 @@
+id,category,question,answer
+1,Admissions,How can I apply for admission?,Apply online through the admissions portal at admissions.greenfield.example by filling in the application form and uploading your mark sheets.
+2,Admissions,What is the last date to apply for undergraduate admission?,The last date for undergraduate applications is June 30 every year.
+3,Admissions,What documents are required for admission?,You need your 10th and 12th mark sheets; a transfer certificate; an ID proof; passport-size photographs; and the entrance exam scorecard.
+4,Admissions,What is the application fee?,The application fee is Rs 1000 for the general category and Rs 500 for the reserved category.
+5,Fees,What is the annual tuition fee for B.Tech?,"The B.Tech tuition fee is Rs 1,20,000 per year."
+6,Fees,Can fees be paid in installments?,Yes. Fees can be paid in two installments: the first at admission and the second before the start of the second semester.
+7,Fees,What is the late fee penalty?,A late fee of Rs 100 per day is charged for delayed payment; up to a maximum of Rs 2000.
+8,Scholarships,Are scholarships available?,Yes. Students who score above 90% in Class 12 receive a merit scholarship of 25% tuition waiver.
+9,Scholarships,How do I apply for need-based financial aid?,Submit your income certificate and the financial aid form to the accounts office within 30 days of admission.
+10,Academics,What programs are offered?,The college offers B.Tech in CSE; ECE; Mechanical and Civil Engineering; M.Tech programs; and an MBA.
+11,Academics,What is the minimum attendance required?,Students must have at least 75% attendance in each course to be eligible to sit for exams.
+12,Academics,How many semesters are there in B.Tech?,B.Tech has 8 semesters spread over four years.
+13,Academics,What is the grading system?,The college uses a 10-point CGPA system. A minimum CGPA of 5.0 is required to graduate.
+14,Hostel,Is hostel accommodation available?,Yes. There are separate hostels for boys and girls with sharing rooms. First-year students get priority.
+15,Hostel,What is the hostel fee?,The hostel fee is Rs 60000 per year including mess charges.
+16,Hostel,What are the hostel curfew timings?,Hostel residents must return to the hostel by 9:30 PM.
+17,Library,What are the library timings?,The library is open 8 AM to 10 PM from Monday to Saturday and 9 AM to 5 PM on Sunday.
+18,Library,How many books can I borrow?,Undergraduate students can borrow up to 4 books for 14 days and may renew them once.
+19,Placements,Does the college provide placement support?,Yes. The placement cell runs campus drives; mock interviews and resume workshops starting from the sixth semester.
+20,Placements,What was the average placement package last year?,The average package last year was 6.5 LPA and the highest package was 24 LPA.
+21,Campus,Is there Wi-Fi on campus?,Yes. High-speed Wi-Fi is available in academic blocks; the library and hostels. Log in with your student ID.
+22,Campus,What sports facilities are available?,The campus has a cricket ground; basketball and tennis courts; an indoor games room and a gym.
+23,Campus,Is there a cafeteria?,Yes. The central cafeteria is open 8 AM to 8 PM and serves vegetarian and non-vegetarian meals.
+24,Support,How can I contact the admissions office?,Email admissions@greenfield.example or call +91-40-5550-1234 on weekdays between 10 AM and 5 PM.
+25,Support,How do I get a bonafide certificate?,Submit the request form at the student services office. The certificate is issued within 3 working days.
+26,Exams,When are semester exams conducted?,Semester exams are held twice a year: in December and in May.
+27,Exams,What is the process for re-evaluation?,Apply within 7 days of result declaration and pay Rs 500 per paper.
+28,Transport,Does the college provide bus service?,Yes. College buses run on major city routes. The annual bus fee is Rs 25000.

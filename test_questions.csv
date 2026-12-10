@@ -1,0 +1,13 @@
+type,question,expected_answer,expected_keywords
+Factual,What is the last date to apply for undergraduate admission?,June 30,June 30
+Factual,What is the annual tuition fee for B.Tech?,"Rs 1,20,000 per year","1,20,000"
+Factual,What is the minimum attendance required?,75% attendance,75%
+Factual,What are the library timings?,8 AM to 10 PM Mon-Sat; 9 AM to 5 PM Sunday,8 AM
+Factual,What are the hostel curfew timings?,9:30 PM,9:30
+Paraphrased,Until when can I submit my undergrad application?,June 30,June 30
+Paraphrased,Do I have to pay the whole fee at once?,No - two installments,installment
+Paraphrased,What time must I be back in the dorm at night?,9:30 PM,9:30
+Paraphrased,Can I get a tuition discount for scoring high in board exams?,25% waiver for >90% in Class 12,25%
+Out-of-dataset,Who is the prime minister of India?,REFUSAL,
+Out-of-dataset,Does the college offer a PhD in Physics?,REFUSAL,
+Out-of-dataset,What is the capital of France?,REFUSAL,
